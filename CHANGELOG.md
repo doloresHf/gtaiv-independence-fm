@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [v0.4.1] - 2026-12-24
+
+### Changed
+- **Promoted to First Stable Release (`Latest`)**: Graduates `v0.4.1-beta.1` Radio Mode sync (`IVRadioBridge.asi` + WinRT SMTC, mid-DJ `0:00` restart, `100 ms` ESC glitch debounce, and SMTC Play/Pause confirmation watchdogs) to formal stable release `v0.4.1` following `12.7+ hours` (`763.8 min`, `47,038` telemetry rows) of multi-hour live soak sessions (`2026-11-29` – `2026-12-01`) with `0` IPC overwrite conflicts, `0` routing conflicts, and clean shutdown flushes (`H==0 && Q==C`).
+- Updated stable `v0.4.1` launcher banners, packaging default version, README, and bilingual Quick Start guides. `Setup.exe` (`IndependenceFM-v3`) supports fresh installs and seamless in-place upgrades from `v0.2.0-beta.1`, `v0.3.0-beta.1`, and `v0.4.1-beta.1`.
+
 ## [v0.4.1-beta.1] - 2026-11-25
 
 ### Added

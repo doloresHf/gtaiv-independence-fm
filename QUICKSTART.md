@@ -1,10 +1,10 @@
-# Independence FM — Quick Start (`v0.4.1-beta.1`)
+# Independence FM — Quick Start (`v0.4.1`)
 
 ## 1. Install or Upgrade
 1. Launch GTA IV normally once, then exit it. Extract the full ZIP to a writable folder.
 2. Run **Setup.exe**:
    - **Fresh install**: Select **GTAIV.exe** (Steam → Manage → Browse local files) and confirm your **User Music** folder. If the Win32 ASI loader (`dinput8.dll`) is missing, follow the Setup prompt to install the official x86 build. Ensure no legacy `IVRadioProbe.asi` sits in `plugins\`. (If another mod already uses `dinput8.dll`, check its compatibility notes first.)
-   - **Upgrading from `v0.2.0-beta.1` / `v0.3.0-beta.1`**: Make sure GTA IV and the tray app are closed, then run the new **Setup.exe** and choose **Yes** to upgrade in place while keeping your folders (retires legacy `IVRadioProbe.{asi,ini}` and installs `IVRadioBridge.{asi,ini}`).
+   - **Upgrading from `v0.2.0-beta.1` / `v0.3.0-beta.1` / `v0.4.1-beta.1`**: Make sure GTA IV and the tray app are closed, then run the new **Setup.exe** and choose **Yes** to upgrade in place while keeping your folders (retires legacy `IVRadioProbe.{asi,ini}` and installs `IVRadioBridge.{asi,ini}`).
 
 ## 2. Configure Isolation, Radio Mode Sync & Audio Source
 - **Zero-Hardware Auto Isolation (Recommended)**:

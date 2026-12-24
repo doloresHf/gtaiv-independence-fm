@@ -1,10 +1,10 @@
-# Independence FM 安装与使用指南（v0.4.1-beta.1）
+# Independence FM 安装与使用指南（v0.4.1）
 
 ## 1. 全新安装或从旧版升级
 1. 先正常运行 GTA IV 一次并退出；将压缩包完整解压至可写文件夹。
 2. 双击 **Setup.exe**：
    - **首次安装**：选择 **GTAIV.exe**（Steam → 管理 → 浏览本地文件）并确认 **User Music** 目录。若缺少 x86 ASI Loader（`dinput8.dll`），按提示下载官方 x86 版本；若 `plugins\` 内有遗留 `IVRadioProbe.asi` 请先移走。（如已有其他 Mod 占用 `dinput8.dll`，请先阅读其说明）。
-   - **从 `v0.2.0-beta.1` / `v0.3.0-beta.1` 原地升级**：先完全退出游戏与托盘程序，直接运行新版 **Setup.exe** 并选「是」原地升级（会自动将旧版 `IVRadioProbe.{asi,ini}` 迁移升级为 `IVRadioBridge.{asi,ini}`，保留原路径并保护自定义修改过的文件）。
+   - **从 `v0.2.0-beta.1` / `v0.3.0-beta.1` / `v0.4.1-beta.1` 原地升级**：先完全退出游戏与托盘程序，直接运行新版 **Setup.exe** 并选「是」原地升级（会自动将旧版 `IVRadioProbe.{asi,ini}` 迁移升级为 `IVRadioBridge.{asi,ini}`，保留原路径并保护自定义修改过的文件）。
 
 ## 2. 配置零硬件静音隔离、电台模式联动与音源
 - **零硬件自动静音隔离（推荐，单耳机 / 单音箱即可使用）**：
